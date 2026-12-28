@@ -4,12 +4,13 @@ A personal preservation patch of Hasbro's 2012 Furby Android app. The ComAir nat
 
 ## Status
 Working. Tested on a Pixel 6 Pro running Android 17, where everything worked. Other phones and tablets are untested.
+Virus Total scan : https://www.virustotal.com/gui/file/7dca33130f1650331c699ddf43f9a33d06141ae56cfb035d0878d77379693cd7?nocache=1
 
 ## Install
 1. Copy `Furby-Hacksby.apk` to a phone running Android 6 or newer.
 2. If another Furby app with a different signature is installed, uninstall it first.
 3. Open the APK and allow installs from that source.
-4. Allow the permissions, turn media volume up and keep the Furby close to the phone.
+4. Allow the permissions (IT WILL CRASH IF YOU DONT!!!!) , turn media volume up and keep the Furby close to the phone.
 
 ## What changed
 - **ComAir:** replaced by `ComAirWrapper.java`. The 32-bit `libGPLibComAir.so` is removed.
