@@ -4,7 +4,7 @@ A personal preservation patch of Hasbro's 2012 Furby Android app. The ComAir nat
 
 ## Status
 Working. Tested on a Pixel 6 Pro running Android 17, where everything worked. Other phones and tablets are untested.
-Virus Total scan : https://www.virustotal.com/gui/file/7dca33130f1650331c699ddf43f9a33d06141ae56cfb035d0878d77379693cd7?nocache=1
+[Virus Total scan](https://www.virustotal.com/gui/file/7dca33130f1650331c699ddf43f9a33d06141ae56cfb035d0878d77379693cd7?nocache=1)
 
 ## Install
 1. Copy `Furby-Hacksby.apk` to a phone running Android 6 or newer.
@@ -46,5 +46,5 @@ The original build used `dx` rather than `d8`, so these `d8` lines are untested.
 Note your phone model, Android version and the screen you were on. In Android Studio's Logcat, copy the lines starting at `FATAL EXCEPTION`.
 
 ## Credits and use
-- Protocol research: Igor Afanasyev's Hacksby (MIT licence; keep its licence notice if you share the protocol code).
-- Furby, the app, its art and sounds belong to Hasbro. This is unofficial and for personal use; please don't redistribute the APK, the game files or the signing key.
+- Protocol research: Igor Afanasyev's Hacksby
+- Furby, the app, its art and sounds belong to Hasbro. This is unofficial and for personal use
